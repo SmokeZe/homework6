@@ -50,6 +50,20 @@ public class Main {
         }
 
         //Задача 9
-        int monthlyDeposit = 29000;
+        int monthlyDeposit2 = 29000;
+        double totalSavings2 = 0.0;
+        double monthlyInterestRate2 = 0.01;
+        for (int month = 1; month <= 12; month++) {
+            totalSavings2 += monthlyDeposit2;
+            totalSavings2 += totalSavings2 * monthlyInterestRate2;
+            System.out.printf("Месяц %d, сумма накоплений равна %.2f рублей%n", month, totalSavings2);
+        }
+
+        //Задача 10
+        int multiplier = 2;
+        for (int i = 1; i <= 10; i++) {
+            int result = multiplier * i;
+            System.out.printf("%d * %d = %d%n", multiplier, i, result);
+        }
     }
 }
